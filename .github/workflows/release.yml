@@ -7,9 +7,6 @@
 #
 # Each target builds natively on its own runner, so the freshly built binary is
 # runnable there to emit its own completions/man pages (no cross-exec).
-#
-# Verify a downloaded archive:
-#   gh attestation verify <archive> --repo P4suta/claude-code-worklog
 
 name: release
 
@@ -30,6 +27,7 @@ env:
 
 jobs:
   meta:
+    name: meta
     runs-on: ubuntu-latest
     outputs:
       version: ${{ steps.v.outputs.version }}
@@ -140,6 +138,7 @@ jobs:
           if-no-files-found: error
 
   release:
+    name: release
     needs: [meta, build]
     runs-on: ubuntu-latest
     permissions:
