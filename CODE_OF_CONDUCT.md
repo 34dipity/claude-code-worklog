@@ -55,10 +55,7 @@ an individual is officially representing the community in public spaces.
 
 ## Enforcement
 
-Instances of abusive, harassing, or otherwise unacceptable behavior may be
-reported to the community leaders responsible for enforcement privately via a
-[GitHub Security Advisory](https://github.com/P4suta/claude-code-worklog/security/advisories/new)
-or by contacting the maintainer ([@P4suta](https://github.com/P4suta)).
+Instances of abusive, harassing, or otherwise unacceptable behavior may be reported to the community leaders responsible for enforcement privately via a [GitHub Security Advisory](https://github.com/34dipity/claude-code-worklog/security/advisories/new) or by contacting the maintainer ([@34dipity](https://github.com/34dipity)).
 All complaints will be reviewed and investigated promptly and fairly.
 
 All community leaders are obligated to respect the privacy and security of the

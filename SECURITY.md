@@ -4,8 +4,7 @@
 
 Please report security issues **privately** via GitHub Security Advisories:
 
-- Go to the [Security tab](https://github.com/P4suta/claude-code-worklog/security/advisories/new)
-  and open a private advisory.
+- Go to the [Security tab](https://github.com/34dipity/claude-code-worklog/security/advisories/new) and open a private advisory.
 
 Please do **not** open a public issue for security-sensitive reports.
 
