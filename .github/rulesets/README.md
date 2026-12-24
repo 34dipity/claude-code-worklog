@@ -13,7 +13,7 @@ They are applied through the GitHub API, not read automatically by GitHub.
 ## Apply / update
 
 ```sh
-REPO=P4suta/claude-code-worklog
+REPO=34dipity/claude-code-worklog
 for f in main-branch release-tags require-signed-commits; do
   gh api -X POST "repos/$REPO/rulesets" --input ".github/rulesets/$f.json"
 done

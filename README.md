@@ -5,7 +5,7 @@ Generate work reports from Claude Code session logs.
 ## Installation
 
 ```sh
-git clone https://github.com/P4suta/claude-code-worklog.git
+git clone https://github.com/34dipity/claude-code-worklog.git
 cd claude-code-worklog
 cargo install --locked --path crates/worklog-cli
 ```

@@ -45,4 +45,10 @@ Normal development and release compiler pins update independently.
 The version-tag workflow builds the existing four native targets and creates draft release assets with checksums and provenance.
 Maintenance verification has no release publication authority.
 
+This command verifies the provenance of a downloaded archive:
+
+```sh
+gh attestation verify <archive> --repo 34dipity/claude-code-worklog
+```
+
 Contributions keep the project's existing dual license, MIT OR Apache-2.0.
